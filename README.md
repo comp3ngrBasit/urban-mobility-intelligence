@@ -1,4 +1,22 @@
+<div align="center">
+
 # Urban Mobility & Traffic Intelligence System
+
+**Geospatial ML platform that forecasts congestion, road speeds, journey times and taxi demand, and finds statistically significant crash hotspots, from live and historical city data.**
+
+[![CI](https://github.com/comp3ngrBasit/urban-mobility-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/comp3ngrBasit/urban-mobility-intelligence/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM%20%C2%B7%20XGBoost%20%C2%B7%20CatBoost-2E7D32)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-336791?logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React%20%2B%20MapLibre-20232A?logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
+
+**NYC TLC** · **NYC DOT live speeds** · **Chicago traffic & crashes** · **OpenStreetMap** · **Open-Meteo**
+
+</div>
 
 A geospatial data-science platform that ingests real urban transport data, models it, and
 serves it through a FastAPI backend and a React map dashboard. It covers NYC taxi trips,
@@ -267,3 +285,7 @@ never reach `data/`, `artifacts/` or this README.
 * Map-matching TLC trips to OSM for link-level travel times
 * Kafka/Redpanda streaming for DOT speeds; dbt models in PostGIS
 * Additional cities through the source registry (e.g. Seattle, San Francisco)
+
+## 17. Contributing and license
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Code is released under the [MIT License](LICENSE). Source datasets keep their publishers' terms (NYC Open Data, City of Chicago, OpenStreetMap ODbL, Open-Meteo CC BY 4.0).
