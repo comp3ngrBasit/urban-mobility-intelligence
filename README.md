@@ -289,3 +289,7 @@ never reach `data/`, `artifacts/` or this README.
 ## 17. Contributing and license
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Code is released under the [MIT License](LICENSE). Source datasets keep their publishers' terms (NYC Open Data, City of Chicago, OpenStreetMap ODbL, Open-Meteo CC BY 4.0).
+
+## Author
+
+**Abdul Basit**, AI/ML Engineer · [LinkedIn](https://www.linkedin.com/in/basit26) · [GitHub](https://github.com/comp3ngrBasit)
